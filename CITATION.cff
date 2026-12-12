@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Book-Scanner: Offline Desktop Utility for Book Digitization"
+version: "3.1.1"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/bobiminchev-ops/Book-Scanner"
+authors:
+  - family-names: "Minchev"
+    given-names: "Boris G."
+    orcid: "https://orcid.org/0009-0006-5773-6651"
+    affiliation: "GTBM Labs"
+abstract: "An open-source, offline desktop utility for fast book scanning and document digitization, featuring auto-scan timer support and batch management."
+keywords:
+  - "book scanning"
+  - "digitization"
+  - "desktop utility"
+  - "offline-first"
+  - "open-source software"
