@@ -1,32 +1,48 @@
+# NETUM Book Scanner Pro v3.1 (Единен финален пакет / Unified Final Release)
 
-  NETUM Книжен Скенер Pro v3.1 — ЕДИНЕН ФИНАЛЕН ПАКЕТ
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
+![Python](https://img.shields.io/badge/Environment-Python%20.venv-green)
+![AI OCR](https://img.shields.io/badge/OCR-Gemini%20API-orange)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-Всичко в една папка "NetumBookScanner_Pro" (можете спокойно да изтриете
-всички стари папки и архиви от предишните версии v1.x, v2.x и v3.0).
+**Български:** Настолно приложение за дигитализиране и сканиране на книги с документен скенер/камера NETUM, локално управление на настройките и интеграция с Gemini API. Всичко е обединено в една единна папка `NetumBookScanner_Pro` (можете спокойно да изтриете всички стари папки и архиви от предишните версии `v1.x`, `v2.x` и `v3.0`).
 
-БЪРЗА ИНСТАЛАЦИЯ НА ЧИСТО:
-  1. Разархивирайте папката "NetumBookScanner_Pro" (напр. в D:\NetumBookScanner_Pro).
-  2. Кликнете веднъж "Create_Desktop_Shortcut.bat" — автоматично изчиства
-     старите преки пътища от работния плот и оставя САМО един нов:
-     "NETUM Book Scanner Pro".
-  3. Стартирайте от новия пряк път (или от "Start_NetumBookScanner.bat").
-     * Първият старт създава средата .venv за ~30 сек; след това тръгва за 1-2 сек.
-     * Вашият Gemini API ключ и настройките се пазят в %APPDATA%\NetumBookScanner
-       и се зареждат автоматично.
+**English:** Desktop application for book digitization and scanning using NETUM document cameras, featuring live preview optimization, local persistent configuration, and Gemini API integration. Packaged as a single standalone directory `NetumBookScanner_Pro` (superseding all legacy `v1.x`, `v2.x`, and `v3.0` folders and archives).
 
-РЕЖИМИ НА КАМЕРАТА (меню "Преглед:" под "Камера #"):
-  1. 8 MP директен (3264x2448, без черни кадри) — най-висока острота.
-  2. Балансиран 5 MP (2592x1944, по-плавен по USB) — по-бързо опресняване
-     при прелистване, БЕЗ смяна на резолюция и БЕЗ черни кадри.
-  3. Двурежимен (1600x1200 плавен -> 8 MP снимка) — най-плавният преглед
-     със защита против черни кадри при снимане.
+---
 
-КЛАВИШНИ КОМБИНАЦИИ:
-  [Space]     - Сканирай разтвор / страница
-  [T]         - Старт / Стоп на авто-таймера (1-60 сек.)
-  [Ctrl + A]  - Маркирай всички страници (работи на BG и EN)
-  [Delete]    - Изтрий маркираните страници (или бутон "Изтрий всички")
-  [Backspace] - Отмени последното заснемане (Undo)
-  [R]         - Завърти на 180 градуса
-  [M]         - Превключи 2 страници / 1 страница
-  [Мишка]     - Клик/влачене върху зелената линия мести гръбчето ръчно
+## Бърза инсталация на чисто / Clean Quick Installation
+
+1. **Разархивиране / Extract:** Разархивирайте архива `NetumBookScanner_Pro_v3.1_FINAL.zip` в локална папка (например `D:\NetumBookScanner_Pro`).
+2. **Създаване на пряк път / Desktop Shortcut:** Стартирайте еднократно **`Create_Desktop_Shortcut.bat`** — скриптът автоматично изчиства старите преки пътища от работния плот и оставя само един актуален пряк път: **`NETUM Book Scanner Pro`**.
+3. **Стартиране / Launch:** Стартирайте програмата от новия пряк път на работния плот или директно чрез **`Start_NetumBookScanner.bat`**:
+   * **Първо стартиране:** Автоматично създава изолирана Python среда (`.venv`) за около **30 секунди**; всяко следващо стартиране отнема **1–2 секунди**.
+   * **Настройки и API ключ:** Вашият Gemini API ключ и потребителските настройки се съхраняват локално в `%APPDATA%\NetumBookScanner` и се зареждат автоматично при старт.
+
+---
+
+## Режими на камерата / Camera Preview Modes
+
+Настройват се от меню **`Преглед:`** под **`Камера #`**:
+
+| № | Режим / Mode | Резолюция / Resolution | Характеристики / Behavior |
+| :- | :--- | :--- | :--- |
+| **1** | **8 MP директен** *(Direct 8 MP)* | `3264 x 2448` | Максимална острота на текста, без черни кадри. |
+| **2** | **Балансиран 5 MP** *(Balanced 5 MP)* | `2592 x 1944` | По-плавно опресняване по USB при прелистване, без смяна на резолюцията и без черни кадри. |
+| **3** | **Двурежимен** *(Dual-Mode)* | `1600 x 1200` $\rightarrow$ `8 MP` | Най-плавен преглед в реално време с автоматично превключване към 8 MP при заснемане и защита против черни кадри. |
+
+---
+
+## Системни пътища и файлове / Key Files & Paths
+
+* `Start_NetumBookScanner.bat` — основен стартов скрипт на приложението.
+* `Create_Desktop_Shortcut.bat` — почистване на стари преки пътища и създаване на актуален пряк път.
+* `.venv\` — автоматично генерирана локална виртуална среда.
+* `%APPDATA%\NetumBookScanner` — директория за конфигурационни файлове и Gemini API ключ.
+
+---
+
+## Автор и лиценз / Author & License
+
+* **Author:** Boris G. Minchev (`GTBM Labs`) | ORCID: `0009-0006-5773-6651`
+* **License:** MIT License
