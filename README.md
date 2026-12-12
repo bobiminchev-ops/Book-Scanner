@@ -1,6 +1,9 @@
 # NETUM Book Scanner Pro v3.1 (Единен финален пакет / Unified Final Release)
 
-**Изтегляне и разархивиране / Download & Extract:** Изтеглете последния архив `NetumBookScanner_Pro_v3.1_FINAL.zip` от секция **[Releases (Latest)](https://github.com/bobiminchev-ops/Book-Scanner/releases/latest)** и го разархивирайте в локална папка (например `D:\NetumBookScanner_Pro`).
+[![Download Latest](https://img.shields.io/badge/DOWNLOAD_LATEST-v3.1_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=238636)](https://github.com/bobiminchev-ops/Book-Scanner/releases/latest)
+
+
+**Изтегляне и разархивиране /или от зеления бутон/ or Download & Extract:** Изтеглете последния архив `NetumBookScanner_Pro_v3.1_FINAL.zip` от секция **[Releases (Latest)](https://github.com/bobiminchev-ops/Book-Scanner/releases/latest)** и го разархивирайте в локална папка (например `D:\NetumBookScanner_Pro`).
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
 ![Python](https://img.shields.io/badge/Environment-Python%20.venv-green)
