@@ -1,4 +1,4 @@
-# NETUM Book Scanner Pro v3.1 (Единен финален пакет / Unified Final Release)
+#Book Scanner Pro v3.1 (Единен финален пакет / Unified Final Release)
 
 [![GitHub Downloads](https://img.shields.io/github/downloads/bobiminchev-ops/Book-Scanner/total?style=for-the-badge&logo=github&logoColor=white&label=DOWNLOADS&color=2ea44f)](https://github.com/bobiminchev-ops/Book-Scanner/releases/latest)
 
